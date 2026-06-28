@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NoCram — Learn Daily. Win Always.</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="tailwind-config.js"></script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="landing.css">
+</head>
+
+<body class="bg-paper text-ink font-body min-h-screen">
+
+  <!-- NAV -->
+  <header class="w-full px-5 sm:px-10 lg:px-16 py-5 flex items-center justify-between fade-up">
+    <a href="#" class="flex items-center gap-2.5">
+      <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-sky flex items-center justify-center shrink-0">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 3L2 8l10 5 8-4.2V16h2V8L12 3z" fill="#FAFBFE"/>
+          <path d="M6 11.5V16c0 2.5 3 4.5 6 4.5s6-2 6-4.5v-4.5l-6 3-6-3z" fill="#FAFBFE" opacity="0.85"/>
+        </svg>
+      </span>
+      <span class="font-display font-semibold text-base sm:text-lg tracking-tight text-ink">NoCram</span>
+    </a>
+
+    <div class="flex items-center gap-2 sm:gap-3">
+      <a href="index.html" class="hidden sm:inline-block px-4 py-2 text-[14px] font-medium text-ink hover:text-skydeep transition-colors">
+        Log in
+      </a>
+      <a href="index.html" class="bg-sky hover:bg-skydeep transition-colors text-white text-[14px] font-semibold px-4 sm:px-5 py-2.5 rounded-lg">
+        Sign up
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="px-5 sm:px-10 lg:px-16 pt-10 sm:pt-16 lg:pt-20 pb-12 sm:pb-16">
+    <div class="max-w-3xl mx-auto text-center">
+      <span class="fade-up inline-block bg-skytint text-skydeep text-[12.5px] font-medium px-3.5 py-1.5 rounded-full mb-5" style="animation-delay: 0.05s;">
+        Built for Nigerian university students
+      </span>
+
+      <h1 class="fade-up font-display text-[34px] sm:text-[48px] lg:text-[56px] font-semibold leading-[1.08] tracking-tight text-ink" style="animation-delay: 0.12s;">
+        Cramming doesn't work.<br/>
+        <span class="text-sky">Daily does.</span>
+      </h1>
+
+      <p class="fade-up text-slate text-[15px] sm:text-[17px] mt-5 leading-relaxed max-w-xl mx-auto" style="animation-delay: 0.2s;">
+        NoCram turns your course syllabus into short daily lessons — with an AI tutor, streaks that keep you consistent, and study groups that keep you honest.
+      </p>
+
+      <div class="fade-up flex flex-col sm:flex-row items-center justify-center gap-3 mt-8" style="animation-delay: 0.28s;">
+        <a href="index.html" class="w-full sm:w-auto bg-sky hover:bg-skydeep transition-colors text-white text-[15px] font-semibold px-7 py-3.5 rounded-lg text-center">
+          Get started free
+        </a>
+        <a href="index.html" class="w-full sm:w-auto form-input text-ink text-[15px] font-medium px-7 py-3.5 rounded-lg text-center hover:bg-skytint transition-colors">
+          Log in
+        </a>
+      </div>
+
+      <p class="fade-up text-slate/70 text-[13px] mt-4" style="animation-delay: 0.34s;">
+        Free to start · No credit card needed
+      </p>
+    </div>
+
+    <!-- Hero visual: streak + lesson card -->
+    <div class="fade-up max-w-2xl mx-auto mt-12 sm:mt-16" style="animation-delay: 0.4s;">
+      <div class="bg-white border border-[#D7E3F7] rounded-2xl p-6 sm:p-8 shadow-[0_8px_30px_rgba(47,111,214,0.08)]">
+        <div class="flex items-center justify-between mb-6">
+          <div>
+            <p class="text-slate text-[13px]">Good morning</p>
+            <p class="font-display font-semibold text-[18px] sm:text-[20px] text-ink">Temidayo 👋</p>
+          </div>
+          <div class="relative w-12 h-12 flex items-center justify-center">
+            <span class="ember-particle absolute w-1 h-1 rounded-full bg-ember" style="left: 38%; animation-delay: 0s;"></span>
+            <span class="ember-particle absolute w-1 h-1 rounded-full bg-embersoft" style="left: 55%; animation-delay: 1s;"></span>
+            <svg class="flame-flicker" width="30" height="30" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2c-1 3-4 4.5-4 8.5a4 4 0 008 0c0-1.2-.4-2-1-2.8.5 2 0 3.3-1 3.8.6-2.3-.3-3.7-2-7.5z" fill="#FFB341"/>
+              <path d="M12 22a6.5 6.5 0 006.5-6.5c0-3-2-4.8-3.2-6.5.3 2.2-.3 3.6-1.5 4.4.4-1.7-.2-2.8-1.3-3.9-2 1.7-4 3.8-4 6 0 3.6 1.8 6.5 3.5 6.5z" fill="#FFB341"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="bg-skytint rounded-xl p-3.5 text-center">
+            <p class="font-display font-semibold text-[20px] text-ember">12</p>
+            <p class="text-[11.5px] text-slate mt-0.5">Day streak</p>
+          </div>
+          <div class="bg-skytint rounded-xl p-3.5 text-center">
+            <p class="font-display font-semibold text-[20px] text-sky">75%</p>
+            <p class="text-[11.5px] text-slate mt-0.5">Today's progress</p>
+          </div>
+          <div class="bg-skytint rounded-xl p-3.5 text-center">
+            <p class="font-display font-semibold text-[20px] text-ink">4</p>
+            <p class="text-[11.5px] text-slate mt-0.5">Courses</p>
+          </div>
+          <div class="bg-skytint rounded-xl p-3.5 text-center">
+            <p class="font-display font-semibold text-[20px] text-ink">15m</p>
+            <p class="text-[11.5px] text-slate mt-0.5">Today's lesson</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="px-5 sm:px-10 lg:px-16 py-14 sm:py-20 bg-skytint">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="font-display text-[26px] sm:text-[34px] font-semibold tracking-tight text-ink">
+          Everything built around one habit
+        </h2>
+        <p class="text-slate text-[15px] mt-3 max-w-md mx-auto">
+          Four features, one goal — show up every day, not just before exams.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+        <div class="bg-white rounded-2xl p-6 border border-[#D7E3F7]">
+          <div class="w-11 h-11 rounded-xl bg-sky/10 flex items-center justify-center mb-4">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5B9BF0" stroke-width="2"><path d="M12 2a4 4 0 014 4v6a4 4 0 11-8 0V6a4 4 0 014-4z"/><path d="M19 10v2a7 7 0 01-14 0v-2M12 19v3"/></svg>
+          </div>
+          <h3 class="font-display font-semibold text-[16px] text-ink mb-1.5">AI Lessons</h3>
+          <p class="text-slate text-[13.5px] leading-relaxed">Your syllabus, broken into daily 10–15 minute lessons generated for each topic.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-[#D7E3F7]">
+          <div class="w-11 h-11 rounded-xl bg-ember/10 flex items-center justify-center mb-4">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="#FFB341"><path d="M12 2c-1 3-4 4.5-4 8.5a4 4 0 008 0c0-1.2-.4-2-1-2.8.5 2 0 3.3-1 3.8.6-2.3-.3-3.7-2-7.5z"/><path d="M12 22a6.5 6.5 0 006.5-6.5c0-3-2-4.8-3.2-6.5.3 2.2-.3 3.6-1.5 4.4.4-1.7-.2-2.8-1.3-3.9-2 1.7-4 3.8-4 6 0 3.6 1.8 6.5 3.5 6.5z"/></svg>
+          </div>
+          <h3 class="font-display font-semibold text-[16px] text-ink mb-1.5">Daily Streaks</h3>
+          <p class="text-slate text-[13.5px] leading-relaxed">Miss a day, lose the streak. The pressure is the whole point — it's why you'll show up.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-[#D7E3F7]">
+          <div class="w-11 h-11 rounded-xl bg-sky/10 flex items-center justify-center mb-4">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5B9BF0" stroke-width="2"><path d="M12 8V4H8M12 8L8 4M12 8h8M16 16l4 4M16 16a4 4 0 100-8 4 4 0 000 8z"/></svg>
+          </div>
+          <h3 class="font-display font-semibold text-[16px] text-ink mb-1.5">AI Tutor</h3>
+          <p class="text-slate text-[13.5px] leading-relaxed">Stuck on a topic? Ask the tutor — it knows exactly what lesson you're on and why.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-[#D7E3F7]">
+          <div class="w-11 h-11 rounded-xl bg-ember/10 flex items-center justify-center mb-4">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFB341" stroke-width="2"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><path d="M2 21v-1a6 6 0 016-6h2a6 6 0 016 6v1M17 14a6 6 0 014 5.7"/></svg>
+          </div>
+          <h3 class="font-display font-semibold text-[16px] text-ink mb-1.5">Study Groups</h3>
+          <p class="text-slate text-[13.5px] leading-relaxed">Join classmates in the same course. Keep each other's streaks alive together.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="px-5 sm:px-10 lg:px-16 py-14 sm:py-20">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="font-display text-[26px] sm:text-[34px] font-semibold tracking-tight text-ink">
+          From syllabus to streak in minutes
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="w-12 h-12 rounded-full bg-sky text-white font-display font-semibold text-[18px] flex items-center justify-center mx-auto mb-4">1</div>
+          <h3 class="font-display font-semibold text-[16px] text-ink mb-1.5">Pick your courses</h3>
+          <p class="text-slate text-[13.5px] leading-relaxed">School, department, level — NoCram matches your real syllabus.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-12 h-12 rounded-full bg-sky text-white font-display font-semibold text-[18px] flex items-center justify-center mx-auto mb-4">2</div>
+          <h3 class="font-display font-semibold text-[16px] text-ink mb-1.5">Get a daily lesson</h3>
+          <p class="text-slate text-[13.5px] leading-relaxed">One topic a day, generated and ready — no searching, no prep.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-12 h-12 rounded-full bg-sky text-white font-display font-semibold text-[18px] flex items-center justify-center mx-auto mb-4">3</div>
+          <h3 class="font-display font-semibold text-[16px] text-ink mb-1.5">Keep the streak alive</h3>
+          <p class="text-slate text-[13.5px] leading-relaxed">Come back tomorrow. That's the whole system.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="px-5 sm:px-10 lg:px-16 py-16 sm:py-20">
+    <div class="max-w-2xl mx-auto text-center bg-ink rounded-3xl px-8 py-12 sm:py-14">
+      <h2 class="font-display text-[26px] sm:text-[32px] font-semibold tracking-tight text-white">
+        Start your streak today
+      </h2>
+      <p class="text-white/70 text-[15px] mt-3 max-w-md mx-auto">
+        Join students already learning a little every day instead of everything the night before.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mt-7">
+        <a href="index.html" class="w-full sm:w-auto bg-sky hover:bg-skylt transition-colors text-white text-[15px] font-semibold px-7 py-3.5 rounded-lg text-center">
+          Sign up free
+        </a>
+        <a href="index.html" class="w-full sm:w-auto text-white/90 text-[15px] font-medium px-7 py-3.5 rounded-lg text-center hover:text-white transition-colors">
+          Log in →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="px-5 sm:px-10 lg:px-16 py-8 border-t border-skytint text-center">
+    <p class="text-slate/70 text-[13px]">© 2026 NoCram. Learn Daily. Win Always.</p>
+  </footer>
+
+</body>
+</html>
