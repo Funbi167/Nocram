@@ -6,16 +6,21 @@
 <title>NoCram — Learn Daily. Win Always.</title>
 
 <script src="https://cdn.tailwindcss.com"></script>
-<script src="tailwind-config.js"></script>
-<link rel="stylesheet" href="landing.css">
+  <script src="tailwind-config.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="landing.css">
 </head>
 
 <body class="bg-paper text-ink font-body min-h-screen">
 
   <!-- Auth Modal -->
   <div id="auth-modal" class="hidden fixed inset-0 bg-ink/60 flex items-center justify-center z-50 p-4">
-    <div class="bg-white rounded-2xl p-6 sm:p-8 w-full max-w-md shadow-xl">
-      <button id="auth-close" class="absolute top-4 right-4 text-slate hover:text-ink text-xl">&times;</button>
+<div class="bg-white rounded-2xl p-6 sm:p-8 w-full max-w-md shadow-xl relative">
+        <button id="auth-close" class="absolute top-4 right-4 text-slate hover:text-ink text-xl">&times;</button>
       <div class="flex gap-2 mb-6">
         <button id="tab-login" data-active="true" class="flex-1 py-2.5 text-[15px] font-semibold text-ink tab-underline">Log in</button>
         <button id="tab-signup" data-active="false" class="flex-1 py-2.5 text-[15px] font-semibold text-slate tab-underline">Sign up</button>
