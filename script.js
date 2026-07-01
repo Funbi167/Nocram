@@ -56,3 +56,15 @@ document.addEventListener('keydown', (e) => {
     document.getElementById('auth-modal').classList.add('hidden');
   }
 });
+
+// Close modal when clicking the X button
+document.getElementById('auth-close').addEventListener('click', () => {
+  document.getElementById('auth-modal').classList.add('hidden');
+});
+
+// Close modal when clicking outside the modal content
+document.getElementById('auth-modal').addEventListener('click', (e) => {
+  if (e.target === e.currentTarget) {
+    document.getElementById('auth-modal').classList.add('hidden');
+  }
+});
