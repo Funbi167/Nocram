@@ -21,19 +21,38 @@ function setMode(mode) {
   formSignup.classList.toggle('flex', !isLogin);
 }
 
+// Auth modal handlers
+document.getElementById('tab-login').addEventListener('click', () => setMode('login'));
+document.getElementById('tab-signup').addEventListener('click', () => setMode('signup'));
+
 // Form submit handlers
-// TODO: wire these to your real endpoints (see SYSTEM ARCHITECTURE: /api/auth/*)
 document.getElementById('form-login').addEventListener('submit', function (e) {
   e.preventDefault();
   const email = document.getElementById('login-email').value;
-  console.log('Login submit:', { email });
-  // TODO: POST /api/auth/login
+  const password = document.getElementById('login-password').value;
+  console.log('Login submit:', { email, password });
 });
 
 document.getElementById('form-signup').addEventListener('submit', function (e) {
   e.preventDefault();
   const name = document.getElementById('signup-name').value;
   const email = document.getElementById('signup-email').value;
-  console.log('Signup submit:', { name, email });
-  // TODO: POST /api/auth/signup → then redirect to onboarding (school/department/level/courses)
+  const password = document.getElementById('signup-password').value;
+  console.log('Signup submit:', { name, email, password });
+});
+
+// Open auth modal from nav/CTA buttons
+document.querySelectorAll('[data-auth-trigger]').forEach(btn => {
+  btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    setMode(btn.dataset.authTrigger);
+    document.getElementById('auth-modal').classList.remove('hidden');
+  });
+});
+
+// Close modal on escape
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    document.getElementById('auth-modal').classList.add('hidden');
+  }
 });
