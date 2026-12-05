@@ -1,0 +1,41 @@
+{
+  "name": "nocram",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NoCram - AI-powered daily learning app for Nigerian university students",
+  "engines": { "node": ">=18.18" },
+  "scripts": {
+    "sync:static": "node scripts/sync-static.mjs",
+    "predev": "npm run sync:static",
+    "dev": "next dev",
+    "prebuild": "npm run sync:static",
+    "build": "prisma generate && next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "postinstall": "prisma generate",
+    "db:migrate:deploy": "prisma migrate deploy",
+    "db:migrate:dev": "prisma migrate dev",
+    "db:seed": "tsx prisma/seed.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@prisma/client": "6.19.3",
+    "@sentry/nextjs": "^8.55.2",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "resend": "^4.8.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.0",
+    "prisma": "6.19.3",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.9"
+  }
+}
